@@ -1,0 +1,258 @@
+
+/* ================= PRODUCT DETAILS ================= */
+
+.pd-section {
+  background: #f6f5ff;
+  
+}
+
+.pd-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+.pd-gallery {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.pd-thumbs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pd-thumbs img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.pd-main {
+  width: 330px;        /* exact control */
+  height: 390px;       /* Figma type proportion */
+}
+.pd-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* RIGHT SIDE */
+
+.pd-content h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #151875;
+  margin-bottom: 15px;
+}
+
+.pd-rating {
+  color: #ffc107;
+  margin-bottom: 10px;
+}
+
+.pd-rating span {
+  color: #151875;
+  margin-left: 10px;
+}
+
+.pd-price {
+  margin-bottom: 20px;
+}
+
+.pd-price .new {
+  font-size: 20px;
+  font-weight: 600;
+  color: #151875;
+  margin-right: 15px;
+}
+
+.pd-price .old {
+  color: #fb2e86;
+  text-decoration: line-through;
+}
+
+.pd-desc {
+  color: #8a8fb9;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.pd-cart {
+  margin-bottom: 20px;
+}
+
+.pd-cart a {
+  color: #151875;
+  font-weight: 500;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.pd-cart i {
+  color: #151875;
+  cursor: pointer;
+}
+
+.pd-meta p {
+  font-size: 14px;
+  color: #151875;
+  margin-bottom: 5px;
+}
+
+.pd-share {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #151875;
+}
+
+.pd-share i {
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+
+
+/* desciption part */
+
+/* ================= TABS ================= */
+
+.pd-tabs {
+  padding: 25px 0;
+  background: #f6f5ff;
+}
+
+.tab-links {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.tab-links li {
+  cursor: pointer;
+  font-weight: 600;
+  color: #151875;
+}
+
+.tab-links .active {
+  color: #151875;
+  border-bottom: 2px solid #151875;
+}
+
+.tab-content h5 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.tab-content p {
+  color: #8a8fb9;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tab-content ul {
+  margin-top: 20px;
+}
+
+.tab-content ul li {
+  margin-bottom: 10px;
+  color: #8a8fb9;
+  font-size: 14px;
+}
+
+
+
+/* related pro */
+
+.related-products {
+  padding: 20px;
+  background: #f6f5ff;
+}
+
+.related-products h3 {
+  margin-bottom: 40px;
+  font-weight: 700;
+  color: #151875;
+}
+
+.rp-card img {
+  width: 100%;
+  border-radius: 6px;
+  height:300px;    
+  margin-bottom: 15px;
+}
+
+.rp-card h6 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #151875;
+}
+
+.rp-card span {
+  color: #151875;
+  font-size: 14px;
+}
+
+
+
+
+
+/* ============================= */
+/*        BRAND STRIP            */
+/* ============================= */
+
+.brand-strip {
+  padding: 30px;
+  background: #f6f5ff;   /* same light bg */
+  
+}
+
+.brand-img {
+  text-align: center;
+}
+
+.brand-img img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
+
+
+
+/* ================= RELATED PRODUCTS HOVER ================= */
+
+.rp-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.rp-card img {
+  transition: transform 0.4s ease;
+}
+
+/* Hover Effect */
+.rp-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.rp-card:hover img {
+  transform: scale(1.08);
+}
+
+.rp-card:hover h6 {
+  color: #fb2e86;
+}

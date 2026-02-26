@@ -1,0 +1,107 @@
+
+
+
+.order-complete-section {
+  
+  background: #f9f9fc;
+}
+
+.order-box {
+  position: relative;
+  border: 2px dashed #e5e5f0;
+  padding: 80px 20px;
+  text-align: center;
+  background: #fff;
+}
+
+/* Side Icons */
+
+.side-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.left-icon {
+  left: -40px;
+}
+
+.right-icon {
+  right: -40px;
+}
+
+.circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #eef0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #1d2a6d;
+}
+
+.circle.pink {
+  background: #ffe6f1;
+  color: #ff2e7e;
+}
+
+/* Center */
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  background: #ffe6f1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff2e7e;
+  font-size: 28px;
+}
+
+.order-content h2 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.order-content p {
+  max-width: 550px;
+  margin: 0 auto 25px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.continue-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #ff2e7e;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+
+
+/* ============================= */
+/*        BRAND STRIP            */
+/* ============================= */
+
+.brand-strip {
+  background: #f6f5ff;   /* same light bg */
+  padding: 70px 0;
+}
+
+.brand-img {
+  text-align: center;
+}
+
+.brand-img img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}

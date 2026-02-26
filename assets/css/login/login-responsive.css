@@ -1,0 +1,29 @@
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  .login-section {
+    padding: 10px 15px;
+  }
+
+  .login-box {
+    padding: 40px 25px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .login-box {
+    padding: 10px 20px;
+  }
+
+  .login-box h2 {
+    font-size: 22px;
+  }
+
+  .login-subtitle {
+    font-size: 13px;
+  }
+
+}

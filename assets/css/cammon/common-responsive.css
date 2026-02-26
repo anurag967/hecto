@@ -1,0 +1,213 @@
+/* =========================================
+   FINAL RESPONSIVE CSS
+========================================= */
+
+/* ---------- Tablet & Mobile ---------- */
+@media (max-width: 991px) {
+
+  /* Hide Purple Top Header */
+  .top-header {
+    display: none;
+  }
+
+  /* Navbar */
+  .navbar-brand {
+    font-size: 24px;
+  }
+
+  .navbar-collapse {
+    padding: 0px 14px;
+  }
+
+  .nav-link {
+    margin: 8px 0;
+  }
+
+  .d-flex {
+    margin-top: 10px;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer-logo {
+    font-size: 28px;
+  }
+
+  .subscribe {
+    flex-direction: column;
+    align-items: flex-start;   /* left align */
+  }
+
+  .subscribe input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .subscribe button {
+    width: 100%;
+    height: 45px;
+  }
+
+  .footer-content {
+    display: block !important;
+  }
+
+  .footer-flex {
+    flex-direction: column;
+    align-items: flex-start;   /* left align */
+    gap: 15px;
+  }
+
+}
+
+
+/* ---------- Small Mobile ---------- */
+@media (max-width: 576px) {
+
+  .navbar {
+    padding: 10px 0;
+  }
+
+  .navbar-brand {
+    font-size: 22px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  .search-input {
+    height: 40px;
+  }
+
+  .search-btn {
+    height: 40px;
+    padding: 0 15px;
+  }
+
+
+
+  /* Footer */
+  .footer {
+    text-align: left;   /* force left */
+  }
+
+  .footer .row > div {
+    margin-bottom: 25px;
+  }
+
+  .contact-text {
+    font-size: 13px;
+  }
+
+  .footer-text {
+    font-size: 14px;
+  }
+
+  .social-icons {
+    justify-content: flex-start;   /* left */
+  }
+
+  .social-icons a {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+  }
+
+}
+
+
+
+/* ===== Mobile Right Section ===== */
+
+.mobile-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Login Icon Button */
+.mobile-login {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0D0E43;
+  background: #fff;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.mobile-login i {
+  font-size: 16px;
+}
+
+/* Hover Effect */
+.mobile-login:hover {
+  background: #FB2E86;
+  color: #fff;
+  border-color: #FB2E86;
+}
+
+/* Toggler Same Height */
+.navbar-toggler {
+  height: 40px;
+  width: 40px;
+  padding: 0;
+  border-radius: 8px;
+}
+
+
+
+/* ============================= */
+/* PAGE TITLE RESPONSIVE CSS */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 991px) {
+
+  .page-title {
+    padding: 20px 0;
+  }
+
+  .page-title .title {
+    font-size: 28px;
+  }
+
+  .breadcrumb {
+    font-size: 14px;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+  .page-title {
+    padding: 12px 0;
+  }
+
+  .page-title-content {
+    text-align: left;   /* mobile me center acha lagta h */
+  }
+
+  .page-title .title {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .breadcrumb {
+    font-size: 13px;
+  }
+
+  .breadcrumb span {
+    display: inline-block;
+    margin: 0 4px;
+  }
+}

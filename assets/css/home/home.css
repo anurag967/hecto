@@ -1,0 +1,769 @@
+/* =============================
+   HERO SECTION
+============================= */
+
+.home-hero {
+  background: #F2F0FF;
+  padding: 30px 0;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #151875;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.home-hero p {
+  color: #8A8FB9;
+  margin-bottom: 30px;
+  font-size: 16px;
+  max-width: 480px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #FB2E86;
+  color: #fff;
+  padding: 14px 35px;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #e91e70;
+}
+
+/* ===== IMAGE SIDE ===== */
+
+.hero-image {
+  text-align: right;
+}
+
+.hero-img-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-img-wrapper img {
+  max-width: 520px;
+  width: 100%;
+}
+
+/* ===== OFFER BADGE ===== */
+
+.offer-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #FB2E86;
+  color: #fff;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  letter-spacing: 1px;
+}
+
+
+
+/* =============================
+   FEATURED PRODUCTS
+============================= */
+
+.featured-products {
+  padding: 35px 0;
+  background: #f6f5ff;
+  margin-bottom: -27px;
+}
+
+.featured-products .section-title {
+  margin-bottom: 40px;
+}
+
+.featured-products .section-title h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #151875;
+}
+
+
+/* =============================
+   PRODUCT CARD
+============================= */
+
+.product-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  
+  height: 100%;
+}
+
+/* IMAGE AREA */
+.product-img {
+  position: relative;
+  background: #ffffff;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img img {
+  max-height: 180px;
+  transition: 0.3s ease;
+}
+
+/* =============================
+   PRODUCT INFO (Niche Wala Part)
+============================= */
+
+.product-info {
+  text-align: center;
+  padding: 20px;
+  background: #f6f5ff;
+  transition: 0.3s ease;
+}
+
+.product-info h5 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #151875;
+  margin-bottom: 8px;
+  transition: 0.3s ease;
+}
+
+.product-code {
+  font-size: 14px;
+  color: #8A8FB9;
+  margin-bottom: 6px;
+  transition: 0.3s ease;
+}
+
+.product-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #FB2E86;
+  transition: 0.3s ease;
+}
+
+/* =============================
+   HOVER EFFECT (PDF Jaisa)
+============================= */
+
+/* Niche wala part blue hoga */
+.product-card:hover .product-info {
+  background: #2F1AC4;
+}
+
+/* Text white hoga */
+.product-card:hover .product-info h5,
+.product-card:hover .product-code {
+  color: #fff;
+}
+
+/* Price pink hi rahe */
+.product-card:hover .product-price {
+  color: #FB2E86;
+}
+
+/* =============================
+   ICONS (Left Side)
+============================= */
+
+.product-icons {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.product-icons a {
+  width: 35px;
+  height: 35px;
+  background: #fff;
+  color: #151875;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.product-icons a:hover {
+  background: #FB2E86;
+  color: #fff;
+}
+
+/* =============================
+   VIEW BUTTON
+============================= */
+
+.view-btn {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #08D15F;
+  color: #fff;
+  padding: 8px 18px;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 4px;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+/* SHOW ICONS + BUTTON ON HOVER */
+.product-card:hover .product-icons {
+  opacity: 1;
+}
+
+.product-card:hover .view-btn {
+  opacity: 1;
+}
+
+
+
+
+
+/* =============================
+   LEATEST PRODUCTS
+============================= */
+
+.latest-products {
+  padding: 17px 0;
+  background: #ffffff;
+}
+
+.latest-tabs {
+  margin-top: -28px;
+}
+
+.latest-tabs a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #151875;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.latest-tabs a.active,
+.latest-tabs a:hover {
+  color: #FB2E86;
+}
+
+.latest-tabs a.active::after,
+.latest-tabs a:hover::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #FB2E86;
+  left: 0;
+  bottom: 0;
+}
+
+/* CARD */
+.latest-card {
+  background: #f6f5ff;
+  padding: 25px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+  margin-bottom: 30px;
+}
+
+.latest-card:hover {
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transform: translateY(-5px);
+}
+
+.latest-img {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.latest-img img {
+  max-height: 180px;
+}
+
+.latest-info h6 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #151875;
+  margin-bottom: 8px;
+}
+
+.latest-price {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.new-price {
+  color: #FB2E86;
+  font-weight: 600;
+}
+
+.old-price {
+  color: #8A8FB9;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.latest-products .section-title {
+  margin-bottom: 30px;
+}
+
+.latest-products .section-title h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #151875;
+}
+
+
+/* =============================
+   WHAT SHOPEX OFFER
+============================= */
+
+.shopex-offer {
+  padding: 0px 0;
+  background: #ffffff;
+}
+
+.offer-card {
+  background: #f6f5ff;
+  padding: 15px 25px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.offer-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.offer-img {
+  height: 80px;   /* image container fixed */
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.offer-img img {
+  max-height: 70px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.offer-card h6 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #151875;
+  margin-bottom: 15px;
+}
+
+.offer-card p {
+  font-size: 14px;
+  color: #8A8FB9;
+  line-height: 1.6;
+}
+
+
+.shopex-offer .section-title {
+  margin-bottom: 50px;
+}
+
+.shopex-offer .section-title h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #151875;
+  margin:-10px
+}
+
+
+
+/* =============================
+   UNIQUE FEATURES SECTION
+============================= */
+
+.unique-features {
+  padding: 0px 0;
+  background: #f1f0ff;
+}
+
+.unique-img img {
+  width: 100%;
+  max-width: 500px;
+}
+
+.unique-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #151875;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+/* Bullet List */
+.unique-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.unique-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 15px;
+  color: #8A8FB9;
+  font-size: 15px;
+}
+
+/* Custom Colored Dots */
+.unique-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 10px;
+  height: 10px;
+  background: #FB2E86;
+  border-radius: 50%;
+}
+
+/* Button */
+.unique-btn {
+  display: inline-block;
+  background: #FB2E86;
+  color: #fff;
+  padding: 12px 30px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.unique-btn:hover {
+  background: #e91e70;
+}
+
+
+
+
+
+/* =============================
+   DISCOUNT BANNER
+============================= */
+
+.discount-banner {
+  padding: 0px 0;
+  background: #f1f0ff;
+}
+
+.discount-content .discount-tag {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FB2E86;
+  margin-bottom: 15px;
+}
+
+.discount-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #151875;
+  margin-bottom: 20px;
+}
+
+.discount-content p {
+  font-size: 15px;
+  color: #8A8FB9;
+  margin-bottom: 25px;
+  max-width: 450px;
+}
+
+.discount-btn {
+  display: inline-block;
+  background: #FB2E86;
+  color: #fff;
+  padding: 12px 30px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.discount-btn:hover {
+  background: #e91e70;
+}
+
+.discount-img img {
+  max-width: 450px;
+  width: 100%;
+}
+
+
+
+
+/* =============================
+   TRENDING PRODUCTS SECTION
+============================= */
+
+.trending-products {
+  padding: 36px 0;
+  margin-bottom: -14px;
+  background: #ffffff;
+}
+
+/* =============================
+   TRENDING SECTION TITLE
+============================= */
+
+.trending-products .section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.trending-products .section-title h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #151875;
+  margin-bottom: -17px;
+}
+
+/* =============================
+   TRENDING CARD
+============================= */
+
+.trending-card {
+  background: #f6f5ff;
+  padding: 30px 20px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.trending-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* =============================
+   TRENDING IMAGE
+============================= */
+
+.trending-img {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.trending-img img {
+  max-height: 160px;
+  width: 100%;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+.trending-card:hover .trending-img img {
+  transform: scale(1.05);
+}
+
+/* =============================
+   TRENDING TEXT
+============================= */
+
+.trending-card h6 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #151875;
+  margin-bottom: 10px;
+}
+
+/* =============================
+   PRICE AREA
+============================= */
+
+.trending-price {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+
+.trend-new {
+  color: #FB2E86;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.trend-old {
+  color: #8A8FB9;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+
+
+
+
+/* =============================
+   TOP CATEGORIES SECTION
+============================= */
+
+.top-categories {
+  padding: 30px 0;
+  background: #ffffff;
+}
+
+/* =============================
+   SECTION TITLE
+============================= */
+
+.top-categories .section-title {
+  margin-bottom: 60px;
+}
+
+.top-categories .section-title h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #151875;
+  margin-bottom: -26px;
+}
+
+/* =============================
+   CATEGORY CARD
+============================= */
+
+.category-card {
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+}
+
+/* =============================
+   ROUND IMAGE
+============================= */
+
+.category-img {
+  width: 220px;
+  height: 220px;
+  margin: 0 auto 25px;
+  background: #f6f5ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.category-img img {
+  max-width: 130px;
+  max-height: 130px;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.category-card:hover .category-img {
+  background: #FB2E86;
+}
+
+.category-card:hover .category-img img {
+  transform: scale(1.1);
+}
+
+/* =============================
+   TEXT AREA
+============================= */
+
+.category-card h6 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #151875;
+  margin-bottom: 6px;
+  transition: 0.3s ease;
+}
+
+.category-price {
+  color: #FB2E86;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.category-card:hover h6 {
+  color: #2F1AC4;
+}
+
+
+
+
+/* =============================
+   NEWSLETTER SECTION
+============================= */
+
+.newsletter-section {
+  padding: 70px 0;
+  background: url("images/newsletter-bg.png") center center no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+/* Optional overlay (agar image light ho to) */
+.newsletter-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(242, 240, 255, 0.85);
+}
+
+.newsletter-content {
+  position: relative;
+  z-index: 2;
+}
+
+.newsletter-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #151875;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+/* BUTTON */
+
+.newsletter-btn {
+  display: inline-block;
+  background: #FB2E86;
+  color: #ffffff;
+  padding: 14px 40px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.newsletter-btn:hover {
+  background: #e91e70;
+}

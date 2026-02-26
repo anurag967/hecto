@@ -1,0 +1,116 @@
+
+/* ============================= */
+/*        BRAND STRIP            */
+/* ============================= */
+
+.brand-strip {
+  background: #f6f5ff;   /* same light bg */
+  padding: 70px 0;
+}
+
+.brand-img {
+  text-align: center;
+}
+
+.brand-img img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
+
+
+
+/* ===== LOGIN SECTION ===== */
+
+.login-section {
+  background: #f6f5ff;}
+
+.login-box {
+  background: #f6f5ff;
+  max-width: 500px;
+  margin: auto;
+  padding: 10px 60px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.login-box h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #8a8fb9;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.login-box input {
+  width: 100%;
+  height: 45px;
+  border: 1px solid #e7e6ef;
+  border-radius: 4px;
+  padding: 0 15px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.login-box input:focus {
+  border-color: #fb2e86;
+  outline: none;
+}
+
+/* Forgot Password */
+.forgot {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.forgot a {
+  font-size: 13px;
+  color: #8a8fb9;
+  text-decoration: none;
+}
+
+.forgot a:hover {
+  color: #fb2e86;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  height: 45px;
+  background: #fb2e86;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #e91e63;
+}
+
+/* Register Text */
+.register-text {
+  font-size: 14px;
+  margin-top: 20px;
+  color: #8a8fb9;
+}
+
+.register-text a {
+  color: #fb2e86;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-text a:hover {
+  text-decoration: underline;
+}

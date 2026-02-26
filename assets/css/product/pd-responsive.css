@@ -1,0 +1,123 @@
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 991px) {
+
+  .pd-card {
+    padding: 25px;
+  }
+
+  .pd-gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pd-thumbs {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .pd-thumbs img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .pd-main {
+    width: 100%;
+    height: auto;
+  }
+
+  .pd-main img {
+    height: auto;
+  }
+
+  .pd-content {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  .pd-cart {
+    justify-content: center;
+  }
+
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+  .pd-card {
+    padding: 18px;
+  }
+
+  .pd-content h2 {
+    font-size: 20px;
+  }
+
+  .pd-price .new {
+    font-size: 18px;
+  }
+
+  .pd-thumbs img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .pd-desc {
+    font-size: 13px;
+  }
+
+  .pd-meta {
+    text-align: center;
+  }
+
+  .pd-share {
+    margin-top: 15px;
+  }
+
+}
+
+
+@media (max-width: 576px) {
+
+  .tab-links {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .tab-links li {
+    font-size: 14px;
+  }
+
+}
+
+
+/* ================= RELATED PRODUCTS MOBILE FIX ================= */
+
+@media (max-width: 576px) {
+
+  .related-products .row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .related-products .col-lg-3,
+  .related-products .col-md-6 {
+    width: 50%;
+    padding: 8px;
+  }
+
+  .rp-card img {
+    height: 180px;   /* choti image */
+    object-fit: cover;
+  }
+
+  .rp-card h6 {
+    font-size: 13px;
+  }
+
+  .rp-card span {
+    font-size: 13px;
+  }
+
+}

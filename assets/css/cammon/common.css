@@ -1,0 +1,220 @@
+
+/* ===== TOP HEADER ===== */
+.top-header {
+    background-color: #7E33E0;
+    color: #fff;
+    font-size: 14px;
+}
+
+.top-header a {
+    color: #fff;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.top-header a:hover {
+    text-decoration: underline;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-brand {
+  padding:0px 10px;
+    font-size: 28px;
+    color: #0D0E43;
+}
+
+.nav-link {
+    color: #0D0E43 !important;
+    font-weight: 500;
+    margin: 0 8px;
+}
+
+.nav-link.active {
+    color: #FB2E86 !important;
+}
+
+/* ===== SEARCH ===== */
+.search-input {
+    border-radius: 0;
+    border-right: none;
+}
+
+.search-btn {
+    background-color: #FB2E86;
+    color: #fff;
+    border-radius: 0;
+}
+
+.search-btn:hover {
+    background-color: #e91e70;
+}
+
+
+
+
+/* Page Title Section */
+.page-title {
+  background: #f6f5ff;
+  padding: 25px 0;
+}
+
+.page-title-content {
+  text-align: left; /* agar center chahiye to center kar dena */
+}
+
+.page-title .title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #151875;
+}
+
+.breadcrumb {
+  font-size: 16px;
+  color: #8a8fb9;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #8a8fb9;
+}
+
+.breadcrumb .active {
+  color: #fb2e86;
+  font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #EEEFFB;
+  padding-top: 15px;
+  color: #8A8FB9;
+}
+
+.footer-logo {
+  font-size: 34px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 25px;
+}
+
+/* Subscribe */
+.subscribe {
+  display: flex;
+  margin-bottom: 25px;
+}
+
+.subscribe input {
+  flex: 1;
+  height: 45px;
+  border: none;
+  padding: 0 15px;
+  outline: none;
+}
+
+.subscribe button {
+  background: #FB2E86;
+  border: none;
+  color: #fff;
+  padding: 0 25px;
+}
+
+/* Contact */
+.contact-title {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.contact-text {
+  font-size: 14px;
+  line-height: 22px;
+}
+
+/* Toggle heading */
+.footer-toggle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  display: block;
+  cursor: pointer;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/* hide checkbox */
+.footer-accordion input {
+  display: none;
+}
+
+/* lists */
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer ul li a {
+  color: #8A8FB9;
+  text-decoration: none;
+}
+
+/* desktop default open */
+.footer-content {
+  display: block;
+}
+/* ===== FOOTER BOTTOM ===== */
+
+.footer-bottom{
+    background: #e7e6f7;
+    padding: 15px 0;
+}
+
+.footer-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-text{
+    margin: 0;
+    font-size: 16px;
+    color: #8A8FB9;
+}
+
+/* ===== SOCIAL ICONS ===== */
+
+.social-icons{
+    display: flex;
+    align-items: center;
+    gap: 15px;   /* icons ke beech gap */
+}
+
+.social-icons a{
+    width: 38px;
+    height: 38px;
+    background: #2e2e8b;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    background: #FB2E86;
+}

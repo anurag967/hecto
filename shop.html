@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hekto - Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+       
+        <link rel="stylesheet" href="assets/css/cammon/common.css ">
+        <link rel="stylesheet" href="assets/css/cammon/common-responsive.css ">
+
+
+
+    <link rel="stylesheet" href="assets/css/shop/shop-responsive.css" />
+    <link rel="stylesheet" href="assets/css/shop/shop.css" />
+
+
+  </head>
+  <body>
+    <!-- ===== TOP HEADER ===== -->
+    <div class="top-header py-2">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <span class="me-3">📧 info@hekto.com</span>
+            <span>📞 (12345) 67890</span>
+          </div>
+
+          <div class="col-md-6 text-center text-md-end">
+            <a href="#">English</a>
+            <a href="#">USD</a>
+            <a href="login.html">Login</a>
+            <a href="shop.html">Wishlist</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== MAIN NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container nav wrapper">
+        <a class="navbar-brand fw-bold" href="index.html">Hekto</a>
+
+
+    <!-- Right Side (Login + Toggler) -->
+    <div class="mobile-right d-lg-none">
+      <a href="login.html" class="mobile-login">
+        <i class="fa-regular fa-user"></i>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#hektoNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button></div>
+
+        <div class="collapse navbar-collapse" id="hektoNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link " href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="pages.html">Pages</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="product.html">Products</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link " href="blog.html">Blog</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="shop.html">Shop</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <form class="d-flex">
+            <input
+              class="form-control search-input"
+              type="search"
+              placeholder="Search"
+            />
+            <button class="btn search-btn" type="submit">🔍</button>
+          </form>
+        </div>
+      
+    </nav>
+
+<!-- PAGE TITLE START -->
+<section class="page-title">
+  <div class="container">
+    
+    <div class="page-title-content">
+      <h1 class="title"> Shopping Curt</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span> . </span>
+        <a href="pages.html">Pages</a>
+        <span> . </span>
+        <span class="active"> Shop</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- PAGE TITLE END -->
+
+
+<!-- SHOPPING CART SECTION START -->
+<section class="shopping-cart-section">
+  <div class="container">
+    <div class="row">
+
+      <!-- LEFT SIDE (CART ITEMS) -->
+      <div class="col-lg-8">
+
+        <!-- HEADINGS -->
+        <div class="row cart-headings text-center mb-4">
+          <div class="col-md-5 text-start">Product</div>
+          <div class="col-md-2">Price</div>
+          <div class="col-md-3">Quantity</div>
+          <div class="col-md-2">Total</div>
+        </div>
+
+        <!-- CART TABLE -->
+        <div class="cart-table">
+
+          <!-- ITEM 1 -->
+          <div class="row cart-item text-center">
+            <div class="col-md-5 d-flex align-items-center text-start">
+              <div class="product-img">
+                <img src="images/c2.jpg" alt="">
+              </div>
+              <div class="product-info">
+                <h6>Ut diam consequat</h6>
+                <span>Color: Brown</span><br>
+                <span>Size: XL</span>
+              </div>
+            </div>
+
+            <div class="col-md-2 price">$32.00</div>
+
+            <div class="col-md-3">
+              <div class="qty-box">
+                <button>-</button>
+                <input type="text" value="1">
+                <button>+</button>
+              </div>
+            </div>
+
+            <div class="col-md-2 total">$32.00</div>
+          </div>
+
+          <!-- ITEM 2 -->
+          <div class="row cart-item text-center">
+            <div class="col-md-5 d-flex align-items-center text-start">
+              <div class="product-img">
+                <img src="images/c1.jpg" alt="">
+              </div>
+              <div class="product-info">
+                <h6>Vel faucibus posuere</h6>
+                <span>Color: Brown</span><br>
+                <span>Size: XL</span>
+              </div>
+            </div>
+
+            <div class="col-md-2 price">$32.00</div>
+
+            <div class="col-md-3">
+              <div class="qty-box">
+                <button>-</button>
+                <input type="text" value="1">
+                <button>+</button>
+              </div>
+            </div>
+
+            <div class="col-md-2 total">$32.00</div>
+          </div>
+
+          <div class="row cart-item text-center">
+            <div class="col-md-5 d-flex align-items-center text-start">
+              <div class="product-img">
+                <img src="images/c3.jpg" alt="">
+              </div>
+              <div class="product-info">
+                <h6>Vel faucibus posuere</h6>
+                <span>Color: Brown</span><br>
+                <span>Size: XL</span>
+              </div>
+            </div>
+
+            <div class="col-md-2 price">$32.00</div>
+
+            <div class="col-md-3">
+              <div class="qty-box">
+                <button>-</button>
+                <input type="text" value="1">
+                <button>+</button>
+              </div>
+            </div>
+
+            <div class="col-md-2 total">$32.00</div>
+          </div>
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="d-flex justify-content-between mt-4">
+          <button class="cart-btn update-btn">Update Cart</button>
+          <button class="cart-btn clear-btn">Clear Cart</button>
+        </div>
+
+      </div>
+
+
+      <!-- RIGHT SIDE (SUMMARY + SHIPPING) -->
+      <div class="col-lg-4 mt-5 mt-lg-0">
+
+        <!-- CART SUMMARY -->
+        <div class="cart-summary">
+          <h6>Cart Totals</h6>
+
+          <div class="summary-row">
+            <span>Subtotals:</span>
+            <span>$219.00</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Totals:</span>
+            <span>$325.00</span>
+          </div>
+
+          <a href="oc.html">
+          <button class="checkout-btn">
+            Proceed To Checkout
+          </button></a>
+        </div>
+
+        <!-- CALCULATE SHIPPING -->
+        <div class="shipping-box">
+          <h6 class="mb-3">Calculate Shipping</h6>
+
+          <input type="text" placeholder="Bangladesh">
+          <input type="text" placeholder="Mirpur Dhaka - 1200">
+          <input type="text" placeholder="Postal Code">
+
+          <button class="shipping-btn">
+            Calculate Shipping
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- SHOPPING CART SECTION END -->
+
+
+
+      
+
+      <!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-lg-4 col-md-6 mb-4 footer-brand">
+        <h3 class="footer-logo">Hekto</h3>
+
+        <div class="subscribe">
+          <input type="email" placeholder="Enter Email Address">
+          <button>Sign Up</button>
+        </div>
+
+        <p class="contact-title">Contact Info</p>
+        <p class="contact-text">
+          17 Princess Road, London, Greater London NW1 8JR, UK
+        </p>
+      </div>
+
+      <!-- Categories -->
+      <div class="col-lg-3 col-md-6 mb-4 footer-accordion">
+        <input type="checkbox" id="cat">
+        <label for="cat" class="footer-toggle">Categories</label>
+
+        <div class="footer-content">
+          <ul>
+            <li><a href="#">Laptops & Computers</a></li>
+            <li><a href="#">Cameras & Photography</a></li>
+            <li><a href="#">Smart Phones & Tablets</a></li>
+            <li><a href="#">Video Games & Consoles</a></li>
+            <li><a href="#">Waterproof Headphones</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Customer Care -->
+      <div class="col-lg-3 col-md-6 mb-4 footer-accordion">
+        <input type="checkbox" id="care">
+        <label for="care" class="footer-toggle">Customer Care</label>
+
+        <div class="footer-content">
+          <ul>
+            <li><a href="#">My Account</a></li>
+            <li><a href="#">Discount</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Orders History</a></li>
+            <li><a href="#">Order Tracking</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Pages -->
+      <div class="col-lg-2 col-md-6 mb-4 footer-accordion">
+        <input type="checkbox" id="pages">
+        <label for="pages" class="footer-toggle">Pages</label>
+
+        <div class="footer-content">
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Browse the Shop</a></li>
+            <li><a href="#">Category</a></li>
+            <li><a href="#">Pre-Built Pages</a></li>
+            <li><a href="#">Visual Composer Elements</a></li>
+            <li><a href="#">WooCommerce Pages</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+<!-- Bottom Bar -->
+<div class="footer-bottom">
+  <div class="container footer-flex">
+    <p class="footer-text">© Webecy - All Rights Reserved</p>
+
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+</div>
+
+</footer>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

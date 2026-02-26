@@ -1,0 +1,39 @@
+/* ================= KEEP DESKTOP STYLE ON MOBILE ================= */
+
+@media (max-width: 576px) {
+
+  .order-box {
+    padding: 50px 15px;
+  }
+
+  /* Side icons ko bahar jane se rokna */
+  .left-icon {
+    left: -20px;
+  }
+
+  .right-icon {
+    right: -20px;
+  }
+
+  .circle {
+    width: 55px;
+    height: 55px;
+    font-size: 18px;
+  }
+
+  .success-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+  }
+
+  .order-content h2 {
+    font-size: 20px;
+  }
+
+  .order-content p {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+
+}

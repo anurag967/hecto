@@ -1,0 +1,103 @@
+
+/* Page Title Section */
+.page-title {
+  background: #f6f5ff;
+  padding: 10px 0;
+}
+
+.page-title-content {
+  text-align: left; /* agar center chahiye to center kar dena */
+}
+
+.page-title .title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #151875;
+}
+
+.breadcrumb {
+  font-size: 16px;
+  color: #8a8fb9;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #8a8fb9;
+}
+
+.breadcrumb .active {
+  color: #fb2e86;
+  font-weight: 500;
+}
+
+
+.page-title .title a {
+  color: #151875;
+  text-decoration: none;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.page-title .title a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background: #fb2e86;
+  transition: 0.3s ease;
+}
+
+.page-title .title a:hover {
+  color: #fb2e86;
+}
+
+.page-title .title a:hover::after {
+  width: 100%;
+}
+
+
+
+/* ============================= */
+/* 📱 Tablet View */
+@media (max-width: 992px) {
+
+  .page-title {
+    padding: 10px 0;
+  }
+
+  .page-title .title {
+    font-size: 18px;
+  }
+
+  .breadcrumb {
+    font-size: 14px;
+  }
+
+}
+
+
+/* ============================= */
+/* 📱 Mobile View */
+@media (max-width: 576px) {
+
+  .page-title {
+    padding: 10px 0;
+  }
+
+  .page-title-content {
+    text-align: center;   /* mobile me center kar diya */
+  }
+
+  .page-title .title {
+    font-size: 16px;
+  }
+
+  .breadcrumb {
+    font-size: 13px;
+  }
+
+}
+

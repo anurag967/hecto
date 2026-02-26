@@ -1,0 +1,38 @@
+/* ================= FORCE ROW STRUCTURE MOBILE ================= */
+
+@media (max-width: 767px) {
+
+  /* Headings same row me */
+  .shopping-cart-section .cart-headings .col-md-5 { width: 40%; }
+  .shopping-cart-section .cart-headings .col-md-2 { width: 15%; }
+  .shopping-cart-section .cart-headings .col-md-3 { width: 30%; }
+
+  /* Cart items same row me */
+  .shopping-cart-section .cart-item {
+    display: flex;
+    align-items: center;
+  }
+
+  .shopping-cart-section .cart-item > .col-md-5 { width: 40%; }
+  .shopping-cart-section .cart-item > .col-md-2 { width: 15%; }
+  .shopping-cart-section .cart-item > .col-md-3 { width: 30%; }
+
+  /* Font thoda chota */
+  .shopping-cart-section .product-info h6 {
+    font-size: 12px;
+  }
+
+  .shopping-cart-section .product-info span {
+    font-size: 10px;
+  }
+
+  .shopping-cart-section .price,
+  .shopping-cart-section .total {
+    font-size: 13px;
+  }
+
+  .shopping-cart-section .qty-box input {
+    width: 30px;
+  }
+
+}
